@@ -7,8 +7,8 @@ tags:
   - BCH
   - 扰动模型
 status: completed
-prev: "[[SLAM_Day01_刚体运动与李群入门]]"
-next: "[[SLAM_Day03_伴随矩阵与不确定性传播]]"
+prev: "[[DAY1 刚体运动与李群李代数]]"
+next: "[[DAY3 伴随矩阵、不确定性传播与 Sophus]]"
 ---
 
 > [!abstract] 本日核心目标

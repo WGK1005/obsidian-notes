@@ -6,7 +6,7 @@ tags:
   - 李群李代数
   - 数学基础
 status: completed
-next: "[[SLAM_Day02_BCH与右雅可比]]"
+next: "[[DAY2 BCH 近似、左右雅可比与扰动求导]]"
 ---
 
 > [!abstract] 本日核心目标
