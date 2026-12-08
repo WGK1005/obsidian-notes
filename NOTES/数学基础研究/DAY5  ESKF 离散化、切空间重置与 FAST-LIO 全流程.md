@@ -12,6 +12,7 @@ prev: "[[DAY4  IMU 误差模型与 ESKF 连续时间状态方程]]"
 next: "[[SLAM_Day06_点云处理与3D-3D配准]]"
 ---
 
+
 > [!abstract] 本日核心目标
 > 1. 掌握连续时间 ESKF 方程的**欧拉离散化**方法，明确 $18\times 18$ 状态转移矩阵 $\boldsymbol{F}$ 与过程噪声协方差 $\boldsymbol{Q}$ 的构造。
 > 2. 理解观测更新后的状态注入（$\boxplus$）、均值清零以及**协方差切空间投影重置（$\boldsymbol{P}_{\text{reset}}$）**的推导与工程意义。
