@@ -9,7 +9,7 @@ tags:
   - Sophus
 status: completed
 prev: "[[DAY2 BCH 近似、左右雅可比与扰动求导]]"
-next: "[[DAY4 - IMU 误差模型与 ESKF 连续时间状态方程]]"
+next: "[[DAY4  IMU 误差模型与 ESKF 连续时间状态方程]]"
 ---
 
 > [!abstract] 本日核心目标

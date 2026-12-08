@@ -9,7 +9,7 @@ tags:
   - 状态估计
 status: completed
 prev: "[[DAY3 伴随矩阵、不确定性传播与 Sophus]]"
-next: "[[SLAM_Day05_ESKF离散化与FAST-LIO全流程]]"
+next: "[[DAY5  ESKF 离散化、切空间重置与 FAST-LIO 全流程]]"
 ---
 
 > [!abstract] 本日核心目标
