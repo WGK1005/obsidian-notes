@@ -9,7 +9,7 @@ tags:
   - 点云去畸变
 status: completed
 prev: "[[DAY4  IMU 误差模型与 ESKF 连续时间状态方程]]"
-next: "[[SLAM_Day06_点云处理与3D-3D配准]]"
+next: "[[DAY6 - 点云预处理、3D-3D 配准与激光 SLAM 框架]]"
 ---
 
 

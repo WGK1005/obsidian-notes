@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "数学基础研究/DAY5  ESKF 离散化、切空间重置与 FAST-LIO 全流程.md",
+                "file": "数学基础研究/DAY6 - 点云预处理、3D-3D 配准与激光 SLAM 框架.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "DAY5  ESKF 离散化、切空间重置与 FAST-LIO 全流程"
+              "title": "DAY6 - 点云预处理、3D-3D 配准与激光 SLAM 框架"
             }
           }
         ]
@@ -202,11 +202,12 @@
   },
   "active": "510e9e8a349367a6",
   "lastOpenFiles": [
+    "数学基础研究/DAY5  ESKF 离散化、切空间重置与 FAST-LIO 全流程.md",
+    "数学基础研究/DAY6 - 点云预处理、3D-3D 配准与激光 SLAM 框架.md",
     "SLAM/80_导航控制闭环_SCURM梯度脱困_纯跟踪控制与十大调参避坑指南.md",
     "深度相机档案/02_博升光电_Berxel_iHawk_100Q_深度相机从零上手与高程图融合实战.md",
     "深度相机档案/01_奥比中光_Orbbec_Astra_Pro_结构光深度相机从零上手与避坑实战.md",
     "深度相机档案/00_深度相机档案_技术路线选型矩阵与通用排错指南.md",
-    "数学基础研究/DAY5  ESKF 离散化、切空间重置与 FAST-LIO 全流程.md",
     "深度相机档案",
     "数学基础研究/DAY3 伴随矩阵、不确定性传播与 Sophus.md",
     "数学基础研究/DAY4  IMU 误差模型与 ESKF 连续时间状态方程.md",
@@ -229,8 +230,6 @@
     "Great Github/高程图.md",
     "Great Github/SLAM建图.md",
     "Great Github/路径规划.md",
-    "Great Github/说明.md",
-    "SLAM/30_SLAM建图_FAST-LIO2紧耦合激光惯导核心剖析.md",
     "数学基础研究",
     "高程图-血泪史",
     "论文库",
