@@ -10,7 +10,7 @@ tags:
   - 单应矩阵
 status: completed
 prev: "[[DAY6 - 点云预处理、3D-3D 配准与激光 SLAM 框架]]"
-next: "[[SLAM_Day08_ORB特征提取与对极几何]]"
+next: "[[DAY8 - ORB 特征提取匹配与 2D-2D 对极几何]]"
 ---
 
 > [!abstract] 本日核心目标

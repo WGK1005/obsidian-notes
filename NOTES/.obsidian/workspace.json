@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "数学基础研究/DAY7 - 相机成像模型、镜头畸变与张正友标定法.md",
+                "file": "数学基础研究/DAY8 - ORB 特征提取匹配与 2D-2D 对极几何.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "DAY7 - 相机成像模型、镜头畸变与张正友标定法"
+              "title": "DAY8 - ORB 特征提取匹配与 2D-2D 对极几何"
             }
           }
         ]
@@ -202,9 +202,10 @@
   },
   "active": "510e9e8a349367a6",
   "lastOpenFiles": [
+    "数学基础研究/DAY7 - 相机成像模型、镜头畸变与张正友标定法.md",
+    "数学基础研究/DAY8 - ORB 特征提取匹配与 2D-2D 对极几何.md",
     "数学基础研究/DAY1 刚体运动与李群李代数.md",
     "数学基础研究/一机器人状态估计的数学基础——向量、矩阵与协方差.md",
-    "数学基础研究/DAY7 - 相机成像模型、镜头畸变与张正友标定法.md",
     "数学基础研究/DAY6 - 点云预处理、3D-3D 配准与激光 SLAM 框架.md",
     "数学基础研究/DAY5  ESKF 离散化、切空间重置与 FAST-LIO 全流程.md",
     "SLAM/80_导航控制闭环_SCURM梯度脱困_纯跟踪控制与十大调参避坑指南.md",
@@ -230,7 +231,6 @@
     "radar档案/04_大疆览沃_Livox_Mid-360_全向固态激光雷达从零上手与避坑实战.md",
     "Great Github/高程图.md",
     "Great Github/SLAM建图.md",
-    "Great Github/路径规划.md",
     "数学基础研究",
     "高程图-血泪史",
     "论文库",
