@@ -10,7 +10,7 @@ tags:
   - 本质矩阵
 status: completed
 prev: "[[DAY7 - 相机成像模型、镜头畸变与张正友标定法]]"
-next: "[[SLAM_Day09_PnP问题深入]]"
+next: "[[DAY9 - PnP 问题深入]]"
 ---
 
 > [!abstract] 本日核心目标
