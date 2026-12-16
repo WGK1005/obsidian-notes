@@ -11,7 +11,7 @@ tags:
   - LOAM
 status: completed
 prev: "[[DAY5  ESKF 离散化、切空间重置与 FAST-LIO 全流程]]"
-next: "[[SLAM_Day07_相机成像模型与张正友标定法]]"
+next: "[[DAY7 - 相机成像模型、镜头畸变与张正友标定法]]"
 ---
 
 > [!abstract] 本日核心目标
