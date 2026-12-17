@@ -11,7 +11,7 @@ tags:
   - RANSAC
 status: completed
 prev: "[[DAY8 - ORB 特征提取匹配与 2D-2D 对极几何]]"
-next: "[[SLAM_Day10_因子图与非线性最小二乘推导]]"
+next: "[[DAY10 - 因子图、MAP 到非线性最小二乘与 GN LM 优化]]"
 ---
 
 > [!abstract] 本日核心目标
