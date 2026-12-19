@@ -11,7 +11,7 @@ tags:
   - LM算法
 status: completed
 prev: "[[DAY9 - PnP 问题深入]]"
-next: "[[SLAM_Day11_稀疏线性代数与舒尔补]]"
+next: "[[DAY11 - 稀疏线性代数、舒尔补与边缘化]]"
 ---
 
 > [!abstract] 本日核心目标
