@@ -12,7 +12,7 @@ tags:
   - BundleAdjustment
 status: completed
 prev: "[[DAY10 - 因子图、MAP 到非线性最小二乘与 GN LM 优化]]"
-next: "[[SLAM_Day12_IMU预积分原理与公式]]"
+next: "[[DAY12 - IMU 预积分完整原理、推导与工程落地]]"
 ---
 
 > [!abstract] 本日核心目标
