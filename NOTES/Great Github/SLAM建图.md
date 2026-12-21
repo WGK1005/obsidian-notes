@@ -33,22 +33,43 @@
 - **项目地址**：https://github.com/ros2/cartographer
 - **核心作用**：Google 开源的经典 2D/3D 实时 SLAM 系统（ROS 2 移植版）。基于局部子图（Submap）构建与分支定界（Branch-and-Bound）回环检测，在室内 2D 栅格建图与长距离防漂移方面非常稳健。
 
+### 5. lt-mapper（长周期多会话激光建图框架）
+- **项目地址**：https://github.com/gisbi-kim/lt-mapper
+- **核心作用**：面向长周期（Lifelong）运行的模块化激光 SLAM 与地图更新框架。支持跨时间的多会话地图对齐（Multi-session alignment）、环境变化检测与动态物体剔除，适合解决真实场景下地图随时间变化与长期维护问题。
+
 ---
 
 ## 二、 重定位与专用平台适配（Localization）
 
-### 5. FAST_LIO_LOCALIZATION_HUMANOID
+### 6. FAST_LIO_LOCALIZATION_HUMANOID
 - **项目地址**：https://github.com/deepglint/FAST_LIO_LOCALIZATION_HUMANOID
 - **核心作用**：格灵深瞳开源的面向人形/足式机器人（如宇树 G1）的实时激光定位与重定位方案。将 FAST-LIO 与 Open3D 点云配准结合，在强动态抖动、大视角变化场景下提供稳定的先验地图重定位能力。
+
+### 7. FAST_LIO_LOCALIZATION
+- **项目地址**：https://github.com/HViktorTsoi/FAST_LIO_LOCALIZATION
+- **核心作用**：基于 FAST-LIO2 的经典开源先验点云地图定位与重定位框架。通过将实时 LIO 里程计与基于全局点云地图的低频 ICP 配准相融合，实现机器人开机后的全局重定位与长航时无漂移定位。
+
+### 8. fastlio_localization
+- **项目地址**：https://github.com/QuintinUmi/fastlio_localization
+- **核心作用**：基于 FAST-LIO2 扩展的轻量化先验地图重定位实现，结合点云配准残差与位姿融合修正，适合在嵌入式或 ROS 2 环境下快速部署低算力重定位流程。
 
 ---
 
 ## 三、 点云基础库与 SLAM 经典教程（Foundation & Learning）
 
-### 6. Open3D
+### 9. Open3D
 - **项目地址**：https://github.com/isl-org/Open3D
 - **核心作用**：现代 3D 数据处理核心开源库（C++/Python）。提供体素降采样、法向量估计、FPFH 特征提取、全局配准（RANSAC/TEASER）与多尺度 ICP，是构建点云全局重定位和离线地图后处理（去噪、切片）的利器。
 
-### 7. slambook2（《视觉 SLAM 十四讲》第二版源码）
+### 10. slambook2（《视觉 SLAM 十四讲》第二版源码）
 - **项目地址**：https://github.com/gaoxiang12/slambook2
 - **核心作用**：高翔博士《视觉 SLAM 十四讲》配套开源工程。系统覆盖李群李代数（Sophus）、非线性优化（Ceres / g2o）、特征提取、直接法、后端位姿图与点云拼接，是打牢 SLAM 数学基础与代码实现规范的必读仓库。
+- **配套电子书（PDF）**：https://github.com/lishuwei0424/Self_Reference_Book_for_VSALM/blob/master/14.%E8%A7%86%E8%A7%89SLAM%E5%8D%81%E5%9B%9B%E8%AE%B2(%E9%AB%98%E7%BF%94%E7%AC%AC%E4%BA%8C%E7%89%88).pdf
+
+---
+
+## 四、 传感器驱动与 SDK（Sensor SDK）
+
+### 11. librealsense（Intel RealSense 深度相机 SDK）
+- **项目地址**：https://github.com/realsenseai/librealsense
+- **核心作用**：Intel RealSense 深度相机官方跨平台开源驱动与 SDK（支持 D435i / D455 等型号）。提供 RGB-D 图像对齐、内参标定读取、IMU 数据流及 ROS/ROS 2 驱动基础，是近场补盲与视觉-惯性融合建图的必备底层库。

@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "数学基础研究/DAY14 - 经典 SLAM 系统全景拆解与工程选型.md",
+                "file": "数学基础研究/DAY15 - 全流程总复盘、工程避坑清单与面试高频题.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "DAY14 - 经典 SLAM 系统全景拆解与工程选型"
+              "title": "DAY15 - 全流程总复盘、工程避坑清单与面试高频题"
             }
           }
         ]
@@ -202,8 +202,10 @@
   },
   "active": "510e9e8a349367a6",
   "lastOpenFiles": [
-    "数学基础研究/DAY13 - 回环检测与全局位姿图优化.md",
+    "数学基础研究/一机器人状态估计的数学基础——向量、矩阵与协方差.md",
+    "数学基础研究/DAY15 - 全流程总复盘、工程避坑清单与面试高频题.md",
     "数学基础研究/DAY14 - 经典 SLAM 系统全景拆解与工程选型.md",
+    "数学基础研究/DAY13 - 回环检测与全局位姿图优化.md",
     "数学基础研究/DAY12 - IMU 预积分完整原理、推导与工程落地.md",
     "数学基础研究/DAY11 - 稀疏线性代数、舒尔补与边缘化.md",
     "数学基础研究/DAY10 - 因子图、MAP 到非线性最小二乘与 GN LM 优化.md",
@@ -226,8 +228,6 @@
     "SLAM/80_后端轨迹优化_MinimumSnap走廊QP与三次B样条LBFGS详解.md",
     "SLAM/70_前端搜索工程_势场地形A星_防切台阶LOS与DP路径化简详解.md",
     "SLAM/60_前端搜索基础_Dijkstra与A星图搜索理论详解.md",
-    "SLAM/50_环境表征与代价地图_SignedESDF_2.5D高程地形与混合地图详解.md",
-    "SLAM/90_足式三维感知导航_2.5D高程代价图_B样条与MPPI全栈理论详解.md",
     "深度相机档案",
     "pic/rc_2027_elevation_slalom_overhang_demo.png",
     "pic/stair_elevation_2cm_preview.png",
