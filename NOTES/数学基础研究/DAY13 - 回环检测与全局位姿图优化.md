@@ -11,7 +11,7 @@ tags:
   - PGO
 status: completed
 prev: "[[DAY12 - IMU 预积分完整原理、推导与工程落地]]"
-next: "[[SLAM_Day14_经典SLAM系统全景串讲]]"
+next: "[[DAY14 - 经典 SLAM 系统全景拆解与工程选型]]"
 ---
 
 > [!abstract] 本日核心目标
